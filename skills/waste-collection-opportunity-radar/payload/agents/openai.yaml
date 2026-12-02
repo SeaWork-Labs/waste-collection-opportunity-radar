@@ -1,0 +1,17 @@
+version: "3.1.1"
+display_name: "保标·垃圾收运商机雷达"
+display_name_en: "Waste Collection Opportunity Radar"
+short_description: "筛选垃圾收集、清运、转运服务及配套车辆设备采购线索"
+description: "发现生活垃圾及专项固废收集、分类、清运、转运和相关车辆设备采购线索，区分服务、设备与末端处置，提取公告依据、资格和关键节点。"
+default_prompt: "使用 $waste-collection-opportunity-radar 检索垃圾收集、清运、转运服务及配套车辆设备采购线索，默认近30天先看首页，区分收运环节与末端处置，保留原文依据并标注未披露和待核验项。"
+examples_zh:
+  - "查全国近30天生活垃圾收集清运、垃圾转运服务招标公告，先看首页，保留原文链接并区分服务项目与设备采购。"
+  - "筛选江苏厨余垃圾收运项目，提取公告披露的服务区域、收运范围、车辆设备、预算口径、服务期限、资格和投标节点；未披露的标待核验。"
+  - "把这批垃圾清运线索按生活垃圾、餐厨/厨余垃圾、大件垃圾、建筑垃圾及车辆设备分类，排除只涉及焚烧或填埋的末端处置项目。"
+examples_en:
+  - "Find nationwide tenders published in the past 30 days for municipal waste collection and hauling; show the first page, retain source links, and distinguish services from equipment purchases."
+  - "Screen Jiangsu food-waste collection projects and extract only disclosed service areas, collection scope, vehicles, budget basis, term, eligibility, and milestones; flag missing facts for verification."
+  - "Classify these waste-hauling leads into municipal, food, bulky, construction waste, and fleet/equipment categories, excluding projects limited to incineration or landfill disposal."
+interface:
+  display_name: "保标·垃圾收运商机雷达"
+  default_prompt: "使用 $waste-collection-opportunity-radar 检索垃圾收集、清运、转运服务及配套车辆设备采购线索，默认近30天先看首页，区分收运环节与末端处置，保留原文依据并标注未披露和待核验项。"
